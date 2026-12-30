@@ -1,0 +1,58 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-18 11:37:51.593689",
+  "name": "Claim",
+  "workflow_action_name": "Claim"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-10 13:09:35.109471",
+  "name": "Start Implementation",
+  "workflow_action_name": "Start Implementation"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-10 14:55:56.429978",
+  "name": "Request Resubmission",
+  "workflow_action_name": "Request Resubmission"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-10 13:09:47.976545",
+  "name": "Complete",
+  "workflow_action_name": "Complete"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-10 15:03:59.403385",
+  "name": "Resubmit",
+  "workflow_action_name": "Resubmit"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-07 23:26:24.302081",
+  "name": "Submit",
+  "workflow_action_name": "Submit"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-04 09:09:01.450998",
+  "name": "Approve",
+  "workflow_action_name": "Approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-12-04 09:09:01.453103",
+  "name": "Reject",
+  "workflow_action_name": "Reject"
+ }
+]

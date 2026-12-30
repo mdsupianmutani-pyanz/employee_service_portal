@@ -1,0 +1,92 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-18 16:12:10.630237",
+  "name": "IT Manager Approve",
+  "style": "",
+  "workflow_state_name": "IT Manager Approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-17 16:46:23.606730",
+  "name": "Implementer INFRA",
+  "style": "",
+  "workflow_state_name": "Implementer INFRA"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "remove",
+  "modified": "2026-12-04 09:09:01.440822",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:11:08.886129",
+  "name": "Manager Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Manager Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:11:28.177254",
+  "name": "Completed",
+  "style": "Success",
+  "workflow_state_name": "Completed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:11:34.658356",
+  "name": "Resubmission Required",
+  "style": "Warning",
+  "workflow_state_name": "Resubmission Required"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:10:59.082732",
+  "name": "Manager Approved",
+  "style": "Primary",
+  "workflow_state_name": "Manager Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:10:40.806359",
+  "name": "DRAFT",
+  "style": "Inverse",
+  "workflow_state_name": "DRAFT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:11:17.670416",
+  "name": "IT Processing",
+  "style": "Warning",
+  "workflow_state_name": "IT Processing"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-12-16 12:10:50.944055",
+  "name": "Submitted",
+  "style": "Info",
+  "workflow_state_name": "Submitted"
+ }
+]

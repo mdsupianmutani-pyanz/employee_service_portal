@@ -323,21 +323,6 @@ doc_events = {
 # ============================================================
 fixtures = [
     {
-        "dt": "DocType",
-        "filters": [
-            [
-                "name",
-                "in",
-                [
-                    "SHARED FOLDER REQUEST",
-                    "Shared Folder Requirement",
-                    "VPN ACCESS REQUEST",
-                    "VPN Access Requirement",
-                ],
-            ]
-        ],
-    },
-    {
         "dt": "Custom Field",
         "filters": [
             ["dt", "in", ["SHARED FOLDER REQUEST", "VPN ACCESS REQUEST"]]
