@@ -323,6 +323,92 @@ doc_events = {
 # ============================================================
 fixtures = [
     {
+        "dt": "DocType",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "SHARED FOLDER REQUEST",
+                    "Shared Folder Requirement",
+                    "VPN ACCESS REQUEST",
+                    "VPN Access Requirement",
+                ],
+            ]
+        ],
+    },
+    {
+        "dt": "Custom Field",
+        "filters": [
+            ["dt", "in", ["SHARED FOLDER REQUEST", "VPN ACCESS REQUEST"]]
+        ],
+    },
+    {
+        "dt": "Property Setter",
+        "filters": [
+            [
+                "doc_type",
+                "in",
+                [
+                    "SHARED FOLDER REQUEST",
+                    "Shared Folder Requirement",
+                    "VPN ACCESS REQUEST",
+                    "VPN Access Requirement",
+                ],
+            ]
+        ],
+    },
+    {
+        "dt": "Role",
+        "filters": [
+            [
+                "name",
+                "in",
+                ["Employee Portal User", "IT MANAGER", "MANAGER", "Tech INFRA"],
+            ]
+        ],
+    },
+    {
+        "dt": "Workflow State",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "Completed",
+                    "DRAFT",
+                    "Implementer INFRA",
+                    "IT Manager Approve",
+                    "IT Processing",
+                    "Manager Approved",
+                    "Manager Rejected",
+                    "Rejected",
+                    "Resubmission Required",
+                    "Submitted",
+                ],
+            ]
+        ],
+    },
+    {
+        "dt": "Workflow Action Master",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "Approve",
+                    "Claim",
+                    "Complete",
+                    "Reject",
+                    "Request Resubmission",
+                    "Resubmit",
+                    "Start Implementation",
+                    "Submit",
+                ],
+            ]
+        ],
+    },
+    {
         "dt": "Web Page",
         "filters": [
             ["name", "in", ["employee-service-portal", "it-manager-dashboard"]]
