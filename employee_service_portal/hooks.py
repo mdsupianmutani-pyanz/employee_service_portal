@@ -325,7 +325,19 @@ fixtures = [
     {
         "dt": "Custom Field",
         "filters": [
-            ["dt", "in", ["SHARED FOLDER REQUEST", "VPN ACCESS REQUEST"]]
+            [
+                "name",
+                "in",
+                [
+                    "SHARED FOLDER REQUEST-workflow_state",
+                    "VPN ACCESS REQUEST-workflow_state",
+                    "User-department",
+                    "User-manager_name",
+                    "User-manager_email",
+                    "Employee-managername",
+                    "Employee-manageremail",
+                ],
+            ]
         ],
     },
     {
