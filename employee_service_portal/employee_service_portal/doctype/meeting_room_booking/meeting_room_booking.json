@@ -1,0 +1,227 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "MRB-.YYYY.-.#####",
+ "creation": "2026-12-17 18:00:28.134719",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_idfv",
+  "meeting_title",
+  "start_datetime",
+  "end_datetime",
+  "column_break_wdmb",
+  "meeting_room",
+  "number_of_attendees",
+  "purpose",
+  "requester_information_section",
+  "employee_name",
+  "employee_department",
+  "booking_created",
+  "requester",
+  "column_break_ivfk",
+  "employee_email",
+  "employee_contact",
+  "booking_status_section",
+  "status",
+  "cancelled_on",
+  "column_break_bkme",
+  "cancellation_reason",
+  "section_break_swet",
+  "calendar_title"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_idfv",
+   "fieldtype": "Section Break",
+   "label": "BOOKING INFORMATION"
+  },
+  {
+   "fieldname": "meeting_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Meeting Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_datetime",
+   "fieldtype": "Datetime",
+   "label": "Start Date/Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_datetime",
+   "fieldtype": "Datetime",
+   "label": "End Date/Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wdmb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meeting_room",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Meeting Room",
+   "options": "MEETING ROOM",
+   "reqd": 1
+  },
+  {
+   "fieldname": "number_of_attendees",
+   "fieldtype": "Int",
+   "label": "Number Of Attendees",
+   "reqd": 1
+  },
+  {
+   "fieldname": "purpose",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Purpose",
+   "reqd": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "requester_information_section",
+   "fieldtype": "Section Break",
+   "label": "REQUESTER INFORMATION"
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "read_only": 1
+  },
+  {
+   "fieldname": "booking_created",
+   "fieldtype": "Datetime",
+   "label": "Booking Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "requester",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Requester",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ivfk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee_email",
+   "fieldtype": "Data",
+   "label": "Employee Email",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_contact",
+   "fieldtype": "Data",
+   "label": "Contact Number",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "booking_status_section",
+   "fieldtype": "Section Break",
+   "label": "BOOKING STATUS"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Booked\nCancelled\nCompleted",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "cancelled_on",
+   "fieldtype": "Datetime",
+   "label": "Cancelled On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_bkme",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cancellation_reason",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Cancellation Reason",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_swet",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "calendar_title",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Calendar Title",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-23 14:08:25.604153",
+ "modified_by": "Administrator",
+ "module": "Employee Service Portal",
+ "name": "MEETING ROOM BOOKING",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

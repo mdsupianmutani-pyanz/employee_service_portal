@@ -1,0 +1,308 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "autoname": "VPN-.YYYY.MM.DD-.#####",
+ "creation": "2026-12-10 10:07:53.978626",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "requester_information_section",
+  "employee_name",
+  "employee_contact",
+  "employee_vpn_account",
+  "column_break_yulo",
+  "employee_email",
+  "access_datetime",
+  "column_break_tcxt",
+  "employee_department",
+  "section_break_kstk",
+  "computer_name",
+  "column_break_uwfb",
+  "employee_sn",
+  "column_break_atvu",
+  "section_break_atnx",
+  "employee_vpn_purpose",
+  "vpn_access_requirement_section",
+  "table_grdk",
+  "vpn_access_validity_period_section",
+  "start_date",
+  "column_break_gyne",
+  "end_date",
+  "approver_information_section",
+  "manager_name",
+  "manager_approval_date",
+  "column_break_xhiu",
+  "manager_email",
+  "manager_decision",
+  "manager_remarks",
+  "it_manager_approval_section",
+  "it_manager_user",
+  "it_manager_approval_date",
+  "column_break_lijd",
+  "it_manager_decision",
+  "it_manager_remarks",
+  "section_break_ss8r",
+  "amended_from",
+  "requester",
+  "reporting_manager_user"
+ ],
+ "fields": [
+  {
+   "bold": 1,
+   "fieldname": "requester_information_section",
+   "fieldtype": "Section Break",
+   "label": "REQUESTER INFORMATION"
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "EMPLOYEE NAME",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_contact",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "EMPLOYEE CONTACT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_vpn_account",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Account",
+   "options": "\nNEW ACCOUNT\nMODIFY\nRENEWAL",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_yulo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee_email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "EMPLOYEE EMAIL",
+   "read_only": 1
+  },
+  {
+   "fieldname": "access_datetime",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "REQUEST DATETIME",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tcxt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee_department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "DEPARTMENT",
+   "options": "Department",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_kstk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "computer_name",
+   "fieldtype": "Data",
+   "label": "COMPUTER NAME"
+  },
+  {
+   "fieldname": "column_break_uwfb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee_sn",
+   "fieldtype": "Data",
+   "label": "PC/LAPTOP SN"
+  },
+  {
+   "fieldname": "column_break_atvu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_atnx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "employee_vpn_purpose",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "PURPOSE OF VPN REQUEST",
+   "reqd": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "vpn_access_requirement_section",
+   "fieldtype": "Section Break",
+   "label": "VPN ACCESS REQUIREMENT"
+  },
+  {
+   "fieldname": "table_grdk",
+   "fieldtype": "Table",
+   "options": "VPN Access Requirement"
+  },
+  {
+   "bold": 1,
+   "fieldname": "vpn_access_validity_period_section",
+   "fieldtype": "Section Break",
+   "label": "VPN ACCESS VALIDITY PERIOD"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "column_break_gyne",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "bold": 1,
+   "fieldname": "approver_information_section",
+   "fieldtype": "Section Break",
+   "label": "APPROVER INFORMATION"
+  },
+  {
+   "fieldname": "manager_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "MANAGER NAME",
+   "read_only": 1
+  },
+  {
+   "fieldname": "manager_approval_date",
+   "fieldtype": "Datetime",
+   "label": "Manager Approval Date"
+  },
+  {
+   "fieldname": "column_break_xhiu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manager_email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "MANAGER EMAIL",
+   "read_only": 1
+  },
+  {
+   "fieldname": "manager_decision",
+   "fieldtype": "Select",
+   "label": "Manager Decision",
+   "options": "\nApprove\nReject"
+  },
+  {
+   "fieldname": "manager_remarks",
+   "fieldtype": "Small Text",
+   "label": "Manager Remarks"
+  },
+  {
+   "fieldname": "it_manager_approval_section",
+   "fieldtype": "Section Break",
+   "label": "IT MANAGER APPROVAL"
+  },
+  {
+   "fieldname": "it_manager_user",
+   "fieldtype": "Link",
+   "label": "IT MANAGER NAME",
+   "options": "User"
+  },
+  {
+   "fieldname": "it_manager_approval_date",
+   "fieldtype": "Datetime",
+   "label": "IT Manager Approval Date"
+  },
+  {
+   "fieldname": "column_break_lijd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "it_manager_decision",
+   "fieldtype": "Select",
+   "label": "IT Manager Decision",
+   "options": "\nApprove\nReject\nResubmit"
+  },
+  {
+   "fieldname": "it_manager_remarks",
+   "fieldtype": "Small Text",
+   "label": "IT Manager Remarks"
+  },
+  {
+   "fieldname": "section_break_ss8r",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VPN ACCESS REQUEST",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "requester",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Requester",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reporting_manager_user",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Reporting Manager User",
+   "options": "User",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-14 11:49:51.502245",
+ "modified_by": "Administrator",
+ "module": "Employee Service Portal",
+ "name": "VPN ACCESS REQUEST",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "employee_name",
+ "track_changes": 1
+}

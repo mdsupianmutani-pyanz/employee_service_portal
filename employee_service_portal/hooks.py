@@ -11,15 +11,14 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "employee_service_portal",
-# 		"logo": "/assets/employee_service_portal/logo.png",
-# 		"title": "Employee Service Portal",
-# 		"route": "/employee_service_portal",
-# 		"has_permission": "employee_service_portal.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+ 	{
+ 		"name": "employee_service_portal",
+ 		"logo": "/assets/employee_service_portal/images/frappe_icon.png",
+ 		"title": "Employee Service Portal",
+ 		"route": "/desk/employee-service-portal",
+ 	}
+ ]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
@@ -35,7 +34,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/employee_service_portal/css/employee_service_portal.css"
-# app_include_js = "/assets/employee_service_portal/js/employee_service_portal.js"
+app_include_js = "/assets/employee_service_portal/js/employee_service_portal.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/employee_service_portal/css/employee_service_portal.css"
@@ -147,6 +146,14 @@ app_license = "mit"
 # -----------
 # Permissions evaluated in scripted ways
 
+permission_query_conditions = {
+    "VPN ACCESS REQUEST": "employee_service_portal.permissions.vpn_access.get_permission_query_conditions",
+}
+
+has_permission = {
+    "VPN ACCESS REQUEST": "employee_service_portal.permissions.vpn_access.has_permission",
+}
+
 # permission_query_conditions = {
 # 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
 # }
@@ -207,6 +214,10 @@ app_license = "mit"
 # override_whitelisted_methods = {
 # 	"frappe.desk.doctype.event.event.get_events": "employee_service_portal.event.get_events"
 # }
+override_whitelisted_methods = {
+    "frappe.website.doctype.web_form.web_form.accept":
+        "employee_service_portal.api.vpn_web_form.accept"
+}
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
@@ -279,3 +290,29 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+scheduler_events = {
+    "cron": {
+        "*/5 * * * *": [
+            "employee_service_portal.api.meeting_room.complete_expired_bookings"
+        ]
+    }
+}
+
+
+
+# ============================================================
+# ESP WORKFLOW NOTIFICATIONS AFTER SUBMISSION V1
+# ============================================================
+
+doc_events = {
+    "VPN ACCESS REQUEST": {
+        "on_update_after_submit":
+            "employee_service_portal.workflow_notifications.notify_after_submit"
+    },
+    "SHARED FOLDER REQUEST": {
+        "on_update_after_submit":
+            "employee_service_portal.workflow_notifications.notify_after_submit"
+    }
+}
+
+# END ESP WORKFLOW NOTIFICATIONS AFTER SUBMISSION V1

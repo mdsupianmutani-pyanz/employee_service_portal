@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-10 11:00:37.223387",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ipurl",
+  "column_break_irqf",
+  "port",
+  "column_break_unab",
+  "server_pathdb_name",
+  "column_break_vkcq",
+  "db_user_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "ipurl",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "IP/URL",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_irqf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "port",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "PORT"
+  },
+  {
+   "fieldname": "column_break_unab",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "server_pathdb_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "SERVER PATH/DB NAME"
+  },
+  {
+   "fieldname": "column_break_vkcq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "db_user_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "DB USER ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-14 10:52:07.157419",
+ "modified_by": "Administrator",
+ "module": "Employee Service Portal",
+ "name": "VPN Access Requirement",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

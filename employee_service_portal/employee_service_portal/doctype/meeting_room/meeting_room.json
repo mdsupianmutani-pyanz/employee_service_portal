@@ -1,0 +1,82 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "MR-.#####",
+ "creation": "2026-12-17 17:50:02.829522",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "room_name",
+  "capacity",
+  "description",
+  "active",
+  "room_display_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "room_name",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Room Floor/Name",
+   "options": "LEVEL 11 - MEETING ROOM\nLEVEL 11 - DISCUSSION ROOM\nLEVEL 12 - MEETING ROOM\nLEVEL 12 - DISCUSSION ROOM\nLEVEL 13 - MEETING ROOM\nLEVEL 13 -  DISCUSSION ROOM 1\nLEVEL 13 - DISCUSSION ROOM 2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Int",
+   "label": "Capacity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "default": "1",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Active"
+  },
+  {
+   "fieldname": "room_display_name",
+   "fieldtype": "Data",
+   "label": "Room Display Name",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-17 20:34:12.076042",
+ "modified_by": "Administrator",
+ "module": "Employee Service Portal",
+ "name": "MEETING ROOM",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "room_display_name",
+ "track_changes": 1
+}
