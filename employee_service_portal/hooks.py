@@ -316,3 +316,72 @@ doc_events = {
 }
 
 # END ESP WORKFLOW NOTIFICATIONS AFTER SUBMISSION V1
+
+
+# ============================================================
+# ESP FIXTURES (version-controlled DB records)
+# ============================================================
+fixtures = [
+    {
+        "dt": "Web Page",
+        "filters": [
+            ["name", "in", ["employee-service-portal", "it-manager-dashboard"]]
+        ],
+    },
+    {
+        "dt": "Web Form",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "meeting-room-booking-form",
+                    "shared-folder-request-form",
+                    "vpn-access-request-form",
+                ],
+            ]
+        ],
+    },
+    {
+        "dt": "Workflow",
+        "filters": [
+            ["name", "in", ["SHARED FOLDER REQUEST", "VPN ACCESS REQUEST"]]
+        ],
+    },
+    {
+        "dt": "Notification",
+        "filters": [
+            ["document_type", "in", ["SHARED FOLDER REQUEST", "VPN ACCESS REQUEST"]]
+        ],
+    },
+    {
+        "dt": "Client Script",
+        "filters": [
+            [
+                "dt",
+                "in",
+                [
+                    "MEETING ROOM",
+                    "MEETING ROOM BOOKING",
+                    "SHARED FOLDER REQUEST",
+                    "VPN ACCESS REQUEST",
+                ],
+            ]
+        ],
+    },
+    {
+        "dt": "Server Script",
+        "filters": [
+            [
+                "reference_doctype",
+                "in",
+                [
+                    "MEETING ROOM BOOKING",
+                    "SHARED FOLDER REQUEST",
+                    "VPN ACCESS REQUEST",
+                ],
+            ]
+        ],
+    },
+]
+# END ESP FIXTURES
