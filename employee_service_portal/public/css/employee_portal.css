@@ -1,0 +1,1989 @@
+/* ==========================================================
+   EMPLOYEE SERVICE PORTAL - MAIN LAYOUT
+   ========================================================== */
+
+.esp-portal {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+    box-sizing: border-box;
+    font-family: Inter, Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* =====================================================
+   MODERN CORPORATE - PORTAL HEADER
+   ===================================================== */
+
+.esp-header {
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        #123b5d 0%,
+        #174a73 55%,
+        #2563a6 100%
+    );
+
+    padding: 34px 38px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(23, 74, 115, 0.14);
+}
+
+/* Decorative background circle */
+.esp-header::after {
+    content: "";
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    right: -65px;
+    top: -130px;
+
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+
+    pointer-events: none;
+}
+
+/* Header title */
+.esp-header h1 {
+    position: relative;
+    z-index: 1;
+
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+}
+
+/* Header subtitle */
+.esp-header p {
+    position: relative;
+    z-index: 1;
+
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #dbeafe;
+}
+
+/* =====================================================
+   WELCOME SECTION - RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 600px) {
+    .esp-welcome {
+        padding: 20px;
+        margin-bottom: 22px;
+    }
+
+    .esp-welcome h2 {
+        font-size: 19px;
+    }
+
+    .esp-welcome p {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================================
+   SECTION HEADINGS
+   ========================================================== */
+
+.esp-section-heading h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* =====================================================
+   MODERN CORPORATE - EMPLOYEE SERVICES
+   ===================================================== */
+
+/* Service grid */
+.esp-portal .esp-services {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+/* Service card */
+.esp-portal .esp-service-card {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+    min-height: 76px;
+    padding: 12px 14px;
+
+    background: linear-gradient(135deg, #ffffff, #f3f8fd);
+    border: 1px solid #dce7f2;
+    border-radius: 12px;
+
+    color: #174a73;
+    text-decoration: none;
+
+    box-shadow: 0 2px 8px rgba(23, 74, 115, 0.05);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+/* Hover effect */
+.esp-portal .esp-service-card:hover {
+    transform: translateY(-3px);
+    border-color: #93b9dc;
+    background: #edf5fc;
+    box-shadow: 0 7px 18px rgba(23, 74, 115, 0.12);
+    text-decoration: none;
+}
+
+/* Keyboard focus */
+.esp-portal .esp-service-card:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+/* Icon and title container */
+.esp-portal .esp-service-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Service icon */
+.esp-portal .esp-service-header .esp-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+
+    margin: 0;
+    padding: 0;
+
+    background: #e6f0fa;
+    border: 1px solid #d2e3f3;
+    border-radius: 10px;
+
+    font-size: 19px;
+    line-height: 1;
+}
+
+/* Service title */
+.esp-portal .esp-service-header h3 {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #174a73;
+
+    overflow-wrap: anywhere;
+}
+
+/* Hide descriptions and action links */
+.esp-portal .esp-service-card p,
+.esp-portal .esp-service-card > span {
+    display: none;
+}
+
+/* =====================================================
+   EMPLOYEE SERVICES - RESPONSIVE
+   ===================================================== */
+
+/* Laptop: 4 cards */
+@media (max-width: 1200px) {
+    .esp-portal .esp-services {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Tablet: 3 cards */
+@media (max-width: 900px) {
+    .esp-portal .esp-services {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Small tablet: 2 cards */
+@media (max-width: 650px) {
+    .esp-portal .esp-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile: 1 card */
+@media (max-width: 400px) {
+    .esp-portal .esp-services {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================================
+   MODERN CORPORATE - EMPLOYEE INFORMATION
+   ===================================================== */
+
+/* Employee information container */
+.esp-employee-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+
+    margin-top: 24px;
+    padding-top: 22px;
+
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Individual information cards */
+.esp-employee-info > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+
+    min-width: 0;
+    padding: 16px 18px;
+
+    background: #f5f9fd;
+    border: 1px solid #e2eaf3;
+    border-radius: 11px;
+
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+/* Hover effect */
+.esp-employee-info > div:hover {
+    background: #edf5fc;
+    border-color: #c6d9ec;
+}
+
+/* Employee information labels */
+.esp-employee-info strong {
+    font-size: 10px;
+    font-weight: 700;
+    color: #71869b;
+
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+}
+
+/* Employee information values */
+.esp-employee-info span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #174a73;
+
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================================
+   EMPLOYEE INFORMATION - RESPONSIVE
+   ===================================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .esp-employee-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .esp-employee-info {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .esp-employee-info > div {
+        padding: 14px 16px;
+    }
+}
+
+/* =====================================================
+   MODERN CORPORATE - MY REQUESTS OVERVIEW
+   ===================================================== */
+
+/* Overview section */
+.esp-overview-section {
+    margin-bottom: 30px;
+}
+
+/* Four-column grid */
+.esp-request-overview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* Base request card */
+.esp-request-card {
+    position: relative;
+    overflow: hidden;
+
+    min-width: 0;
+    min-height: 125px;
+    padding: 22px 24px;
+
+    background: #ffffff;
+    border: 1px solid #e2eaf3;
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 12px rgba(23, 74, 115, 0.04);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+/* Colored top accent */
+.esp-request-card::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+
+    background: #174a73;
+}
+
+/* Hover effect */
+.esp-request-card:hover {
+    transform: translateY(-3px);
+    border-color: #bfd5e8;
+    box-shadow: 0 8px 22px rgba(23, 74, 115, 0.10);
+}
+
+/* Keyboard accessibility */
+.esp-request-card:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+/* Card label */
+.esp-request-label {
+    margin-bottom: 12px;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: #64748b;
+}
+
+/* Request count */
+.esp-request-value {
+    font-size: 36px;
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+/* =====================================================
+   INDIVIDUAL REQUEST CARD COLORS
+   ===================================================== */
+
+/* Total Requests - Corporate Blue */
+.esp-total {
+    background: linear-gradient(145deg, #ffffff, #f2f7ff);
+}
+
+.esp-total::before {
+    background: #2563eb;
+}
+
+.esp-total .esp-request-value {
+    color: #2563eb;
+}
+
+/* Pending - Amber */
+.esp-pending {
+    background: linear-gradient(145deg, #ffffff, #fffaf0);
+}
+
+.esp-pending::before {
+    background: #d97706;
+}
+
+.esp-pending .esp-request-value {
+    color: #d97706;
+}
+
+/* In Progress - Cyan */
+.esp-progress {
+    background: linear-gradient(145deg, #ffffff, #f0fbff);
+}
+
+.esp-progress::before {
+    background: #0891b2;
+}
+
+.esp-progress .esp-request-value {
+    color: #0891b2;
+}
+
+/* Completed - Green */
+.esp-completed {
+    background: linear-gradient(145deg, #ffffff, #f0fdf4);
+}
+
+.esp-completed::before {
+    background: #16a34a;
+}
+
+.esp-completed .esp-request-value {
+    color: #16a34a;
+}
+
+/* =====================================================
+   MY REQUESTS OVERVIEW - RESPONSIVE
+   ===================================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .esp-request-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .esp-request-overview {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .esp-request-card {
+        min-height: 105px;
+        padding: 18px 20px;
+    }
+
+    .esp-request-value {
+        font-size: 30px;
+    }
+}
+
+/* ==========================================================
+   REQUEST DETAILS MODAL
+   ========================================================== */
+
+.esp-modal[hidden] {
+    display: none !important;
+}
+
+.esp-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.esp-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.esp-modal-content {
+    position: relative;
+    width: min(900px, 100%);
+    max-height: 85vh;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.esp-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.esp-modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.esp-modal-close {
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font-size: 30px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.esp-modal-body {
+    padding: 20px 24px;
+    overflow-y: auto;
+}
+
+.esp-modal-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.esp-modal-table th,
+.esp-modal-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+}
+
+.esp-modal-table th {
+    background: #f8fafc;
+    font-weight: 700;
+}
+
+.esp-request-row {
+    cursor: pointer;
+}
+
+.esp-request-row:hover {
+    background: #f1f5f9;
+}
+
+.esp-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.esp-status.green {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.esp-status.red {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.esp-status.blue {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.esp-status.orange {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+.esp-status.gray {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+/* =====================================================
+   MODERN CORPORATE - MY RECENT REQUESTS
+   ===================================================== */
+
+/* Main container */
+.esp-recent-requests {
+    width: 100%;
+    max-width: 1352px;
+    margin: 30px auto 0;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid #d8e6f3;
+    border-radius: 14px;
+
+    overflow: hidden;
+    box-shadow: 0 3px 14px rgba(23, 74, 115, 0.07);
+
+    transition: box-shadow 0.2s ease;
+}
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.esp-recent-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 18px 20px;
+
+    background: linear-gradient(135deg, #ffffff, #f5f9fd);
+    border-bottom: 1px solid #e8eef4;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition: background 0.2s ease;
+}
+
+.esp-recent-header:hover {
+    background: #edf5fc;
+}
+
+/* Header title */
+.esp-recent-title {
+    color: #174a73;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Header subtitle */
+.esp-recent-subtitle {
+    margin-top: 4px;
+    color: #71869b;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+/* View All button */
+.esp-view-all {
+    margin-left: auto;
+    padding: 7px 10px;
+
+    color: #174a73;
+    font-size: 12px;
+    font-weight: 700;
+
+    background: transparent;
+    border: 0;
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+.esp-view-all:hover {
+    background: #e6f0fa;
+    text-decoration: none;
+}
+
+/* Expand/collapse arrow */
+.esp-recent-header::after {
+    content: "⌄";
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 28px;
+    height: 28px;
+
+    margin-left: 4px;
+
+    background: #e6f0fa;
+    border-radius: 8px;
+
+    color: #174a73;
+    font-size: 22px;
+    font-weight: 700;
+
+    transition: transform 0.2s ease;
+}
+
+/* Rotate arrow when collapsed */
+.esp-recent-requests.esp-collapsed .esp-recent-header::after {
+    transform: rotate(-90deg);
+}
+
+/* Hide body when collapsed */
+.esp-recent-requests.esp-collapsed .esp-recent-body {
+    display: none;
+}
+
+/* Remove header divider when collapsed */
+.esp-recent-requests.esp-collapsed .esp-recent-header {
+    border-bottom: none;
+}
+
+/* =====================================================
+   REQUEST LIST
+   ===================================================== */
+
+.esp-recent-body {
+    padding: 0 20px;
+}
+
+/* Request row */
+.esp-recent-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 14px 8px;
+
+    border-bottom: 1px solid #edf1f5;
+
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.esp-recent-item:last-child {
+    border-bottom: none;
+}
+
+.esp-recent-item:hover {
+    background: #f7fbff;
+}
+
+.esp-recent-item:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -2px;
+}
+
+/* Request details columns */
+.esp-recent-item-main {
+    display: grid;
+    grid-template-columns: 180px 220px 180px;
+    align-items: center;
+    gap: 20px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+/* Request type */
+.esp-recent-request-type {
+    color: #174a73;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Request ID */
+.esp-recent-request-id {
+    color: #4f5d6b;
+    font-size: 12px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+/* Request date */
+.esp-recent-date {
+    color: #7b8794;
+    font-size: 11px;
+}
+
+/* =====================================================
+   STATUS BADGES
+   ===================================================== */
+
+.esp-recent-status {
+    flex-shrink: 0;
+    min-width: 110px;
+
+    padding: 5px 10px;
+
+    border-radius: 12px;
+
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.esp-status-pending {
+    background: #fff4d6;
+    color: #8a6500;
+}
+
+.esp-status-approved {
+    background: #e7f1ff;
+    color: #174a73;
+}
+
+.esp-status-processing {
+    background: #f0e8ff;
+    color: #6842a8;
+}
+
+.esp-status-completed {
+    background: #e4f6ec;
+    color: #247a48;
+}
+
+.esp-status-resubmission {
+    background: #fff0df;
+    color: #a85a00;
+}
+
+.esp-status-rejected {
+    background: #fde8e8;
+    color: #b42318;
+}
+
+.esp-status-default {
+    background: #edf2f7;
+    color: #5f6f7e;
+}
+
+/* =====================================================
+   EMPTY STATE
+   ===================================================== */
+
+.esp-empty-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    min-height: 80px;
+    padding: 16px 20px;
+
+    text-align: left;
+}
+
+.esp-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+
+    border-radius: 12px;
+    background: #eef6ff;
+    color: #174a73;
+}
+
+.esp-empty-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.esp-empty-title {
+    color: #34495e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.esp-empty-description {
+    color: #7b8794;
+    font-size: 11px;
+}
+
+/* =====================================================
+   RESPONSIVE - TABLET
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .esp-recent-item-main {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .esp-recent-item {
+        align-items: flex-start;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE - MOBILE
+   ===================================================== */
+
+@media (max-width: 480px) {
+
+    .esp-recent-header {
+        padding: 15px;
+    }
+
+    .esp-recent-body {
+        padding: 0 12px;
+    }
+
+    .esp-recent-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .esp-recent-status {
+        align-self: flex-start;
+    }
+
+    .esp-recent-title {
+        font-size: 14px;
+    }
+
+    .esp-recent-subtitle {
+        font-size: 11px;
+    }
+}
+
+/* =========================================================
+   EMPLOYEE SERVICE PORTAL
+   MEETING ROOM SCHEDULER
+   ========================================================= */
+
+/* MAIN CONTAINER */
+
+#esp-meeting-scheduler {
+    width: 100%;
+    max-width: 1352px;
+    margin: 30px auto 0;
+    padding: 24px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+
+    font-family: Inter, Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* HEADER */
+
+#esp-meeting-scheduler .esp-sch-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+#esp-meeting-scheduler .esp-sch-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#esp-meeting-scheduler .esp-sch-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+#esp-meeting-scheduler .esp-sch-subtitle {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* HEADER BUTTONS */
+
+#esp-meeting-scheduler .esp-sch-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#esp-meeting-scheduler .esp-sch-nav,
+#esp-meeting-scheduler .esp-sch-today {
+    height: 36px;
+    padding: 0 14px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+
+    background: #ffffff;
+    color: #334155;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#esp-meeting-scheduler .esp-sch-nav {
+    width: 36px;
+    padding: 0;
+    font-size: 20px;
+}
+
+#esp-meeting-scheduler .esp-sch-nav:hover,
+#esp-meeting-scheduler .esp-sch-today:hover {
+    background: #f1f5f9;
+    border-color: #93c5fd;
+    color: #2563eb;
+}
+
+/* BOOK ROOM BUTTON */
+
+#esp-meeting-scheduler .esp-sch-book {
+    height: 36px;
+    padding: 0 16px;
+
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #ffffff;
+
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 9px rgba(37, 99, 235, 0.2);
+}
+
+#esp-meeting-scheduler .esp-sch-book:hover {
+    filter: brightness(1.07);
+}
+
+/* DATE BAR */
+
+#esp-meeting-scheduler .esp-sch-datebar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    padding: 14px 16px;
+    margin-bottom: 18px;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+#esp-meeting-scheduler .esp-sch-date-icon {
+    display: flex;
+    align-items: center;
+    color: #64748b;
+}
+
+#esp-meeting-scheduler .esp-sch-date {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+}
+
+/* LEGEND */
+
+#esp-meeting-scheduler .esp-sch-legend {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-left: auto;
+
+    font-size: 11px;
+    color: #64748b;
+}
+
+#esp-meeting-scheduler .esp-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#esp-meeting-scheduler .esp-legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+#esp-meeting-scheduler .esp-legend-dot.booked {
+    background: #f5be23;
+}
+
+#esp-meeting-scheduler .esp-legend-dot.completed {
+    background: #22c55e;
+}
+
+#esp-meeting-scheduler .esp-legend-dot.cancelled {
+    background: #ef4444;
+}
+
+/* LOADING */
+
+#esp-meeting-scheduler .esp-sch-loading {
+    padding: 30px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* SCROLLABLE SCHEDULE */
+
+#esp-meeting-scheduler .esp-sch-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    background: #ffffff;
+    scroll-behavior: smooth;
+}
+
+/* TIMELINE GRID */
+
+#esp-meeting-scheduler .esp-sch-grid {
+    position: relative;
+    min-width: 1620px;
+}
+
+/* TIME HEADER */
+
+#esp-meeting-scheduler .esp-time-row {
+    display: flex;
+    height: 48px;
+
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#esp-meeting-scheduler .esp-time-room {
+    position: sticky;
+    left: 0;
+    z-index: 30;
+
+    width: 240px;
+    min-width: 240px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 16px;
+
+    background: #f8fafc;
+    border-right: 1px solid #e2e8f0;
+
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #64748b;
+}
+
+#esp-meeting-scheduler .esp-hour {
+    width: 115px;
+    min-width: 115px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+
+    border-right: 1px solid #e2e8f0;
+}
+
+/* FLOOR ROW */
+
+#esp-meeting-scheduler .esp-floor-row {
+    display: flex;
+    min-height: 34px;
+
+    background: #f1f5f9;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#esp-meeting-scheduler .esp-floor-title {
+    position: sticky;
+    left: 0;
+    z-index: 25;
+
+    width: 240px;
+    min-width: 240px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 16px;
+
+    background: #f1f5f9;
+    border-right: 1px solid #e2e8f0;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #475569;
+}
+
+#esp-meeting-scheduler .esp-floor-fill {
+    flex: 1;
+}
+
+/* ROOM ROW */
+
+#esp-meeting-scheduler .esp-room-row {
+    display: flex;
+    min-height: 78px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#esp-meeting-scheduler .esp-room-row:hover {
+    background: #f8fafc;
+}
+
+/* ROOM INFORMATION */
+
+#esp-meeting-scheduler .esp-room-cell {
+    position: sticky;
+    left: 0;
+    z-index: 20;
+
+    width: 240px;
+    min-width: 240px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 10px 16px;
+
+    background: #ffffff;
+    border-right: 1px solid #e2e8f0;
+}
+
+#esp-meeting-scheduler .esp-room-name {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+#esp-meeting-scheduler .esp-room-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+
+    font-size: 10px;
+    color: #64748b;
+}
+
+#esp-meeting-scheduler .esp-room-status {
+    padding: 2px 7px;
+    border-radius: 10px;
+
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+/* ROOM TIMELINE */
+
+#esp-meeting-scheduler .esp-room-track {
+    position: relative;
+
+    width: 1380px;
+    min-width: 1380px;
+    min-height: 78px;
+
+    cursor: crosshair;
+
+    background-image: repeating-linear-gradient(
+        to right,
+        transparent 0,
+        transparent 114px,
+        rgba(15, 23, 42, 0.07) 114px,
+        rgba(15, 23, 42, 0.07) 115px
+    );
+}
+
+/* BOOKING CARD */
+
+#esp-meeting-scheduler .esp-booking {
+    position: absolute;
+    top: 10px;
+
+    height: 58px;
+    min-width: 35px;
+
+    padding: 7px 10px 7px 12px;
+    box-sizing: border-box;
+
+    border-radius: 9px;
+    overflow: hidden;
+
+    cursor: pointer;
+    z-index: 8;
+
+    transition: box-shadow 0.2s ease;
+}
+
+#esp-meeting-scheduler .esp-booking-title {
+    font-size: 11px;
+    font-weight: 700;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    margin-bottom: 4px;
+}
+
+#esp-meeting-scheduler .esp-booking-time {
+    font-size: 9px;
+    font-weight: 600;
+    opacity: 0.8;
+    white-space: nowrap;
+}
+
+/* BOOKED */
+
+#esp-meeting-scheduler .esp-booking.booked {
+    background: rgba(255, 220, 70, 0.25);
+    border: 1px solid #f5be23;
+    color: #725500;
+}
+
+/* COMPLETED */
+
+#esp-meeting-scheduler .esp-booking.completed {
+    background: rgba(34, 197, 94, 0.2);
+    border: 1px solid #22c55e;
+    color: #166534;
+}
+
+/* CANCELLED */
+
+#esp-meeting-scheduler .esp-booking.cancelled {
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid #ef4444;
+    color: #991b1b;
+    opacity: 0.8;
+}
+
+/* BOOKING ACCENT */
+
+#esp-meeting-scheduler .esp-booking::before {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    top: 6px;
+    bottom: 6px;
+
+    width: 3px;
+    border-radius: 0 4px 4px 0;
+}
+
+#esp-meeting-scheduler .esp-booking.booked::before {
+    background: #f5be23;
+}
+
+#esp-meeting-scheduler .esp-booking.completed::before {
+    background: #22c55e;
+}
+
+#esp-meeting-scheduler .esp-booking.cancelled::before {
+    background: #ef4444;
+}
+
+/* CURRENT TIME INDICATOR */
+
+#esp-meeting-scheduler .esp-now-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+
+    width: 2px;
+    z-index: 15;
+
+    pointer-events: none;
+
+    background: #14b8a6;
+    box-shadow: 0 0 6px rgba(20, 184, 166, 0.55);
+}
+
+/* SCROLLBAR */
+
+#esp-meeting-scheduler .esp-sch-scroll::-webkit-scrollbar {
+    height: 10px;
+}
+
+#esp-meeting-scheduler .esp-sch-scroll::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.3);
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    #esp-meeting-scheduler {
+        padding: 16px;
+    }
+
+    #esp-meeting-scheduler .esp-sch-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #esp-meeting-scheduler .esp-sch-actions {
+        width: 100%;
+    }
+
+    #esp-meeting-scheduler .esp-sch-datebar {
+        align-items: flex-start;
+    }
+
+    #esp-meeting-scheduler .esp-sch-legend {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    #esp-meeting-scheduler .esp-time-room,
+    #esp-meeting-scheduler .esp-floor-title,
+    #esp-meeting-scheduler .esp-room-cell {
+        width: 190px;
+        min-width: 190px;
+    }
+
+    #esp-meeting-scheduler .esp-sch-grid {
+        min-width: 1570px;
+    }
+}
+
+/* =====================================================
+   EMPLOYEE SERVICES - RESPONSIVE LAYOUT
+   ===================================================== */
+
+/* Laptop: 4 cards per row */
+@media (max-width: 1200px) {
+    .esp-portal .esp-services {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Tablet: 3 cards per row */
+@media (max-width: 900px) {
+    .esp-portal .esp-services {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Small tablet: 2 cards per row */
+@media (max-width: 650px) {
+    .esp-portal .esp-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile: 1 card per row */
+@media (max-width: 400px) {
+    .esp-portal .esp-services {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   STEP 81.8 — IT MANAGER DASHBOARD
+   Employee Service Portal
+   Modern Corporate Theme
+   ========================================================= */
+
+#esp-it-dashboard-container {
+    width: 100%;
+    margin-top: 24px;
+    font-family: inherit;
+    color: #334155;
+}
+
+#esp-it-dashboard-container * {
+    box-sizing: border-box;
+}
+
+/* DASHBOARD LAUNCHER */
+
+#esp-it-dashboard-container .esp-it-launcher {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 22px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+}
+
+#esp-it-dashboard-container .esp-it-launcher-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #174A73;
+}
+
+#esp-it-dashboard-container .esp-it-launcher-subtitle {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+#esp-it-dashboard-container .esp-it-dashboard-toggle {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #174A73;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#esp-it-dashboard-container .esp-it-dashboard-toggle:hover {
+    background: #123a5b;
+}
+
+#esp-it-dashboard-container
+.esp-it-dashboard-toggle[aria-expanded="true"] {
+    background: #dc2626;
+}
+
+/* DASHBOARD PANEL */
+
+#esp-it-dashboard-container .esp-it-dashboard-panel {
+    margin-top: 18px;
+}
+
+#esp-it-dashboard-container .esp-it-loading,
+#esp-it-dashboard-container .esp-it-denied {
+    padding: 28px 20px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-denied {
+    color: #b91c1c;
+    background: #fef2f2;
+}
+
+/* DASHBOARD HEADER */
+
+#esp-it-dashboard-container .esp-it-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-title {
+    font-size: 18px;
+    font-weight: 750;
+    color: #174A73;
+}
+
+#esp-it-dashboard-container .esp-it-subtitle {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+#esp-it-dashboard-container .esp-it-generated {
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #f1f5f9;
+    font-size: 11px;
+    color: #64748b;
+}
+
+/* SECTION HEADERS */
+
+#esp-it-dashboard-container .esp-it-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-section-space {
+    margin-top: 28px;
+}
+
+#esp-it-dashboard-container .esp-it-section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #174A73;
+}
+
+#esp-it-dashboard-container .esp-it-section-subtitle {
+    margin-top: 4px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+/* KPI CARDS */
+
+#esp-it-dashboard-container .esp-it-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-kpi {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 118px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#esp-it-dashboard-container .esp-it-kpi:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+}
+
+#esp-it-dashboard-container .esp-it-kpi::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    bottom: 12px;
+    left: 0;
+    width: 4px;
+    background: #94a3b8;
+    border-radius: 0 4px 4px 0;
+}
+
+#esp-it-dashboard-container .esp-it-kpi-label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #64748b;
+}
+
+#esp-it-dashboard-container .esp-it-kpi-value {
+    margin: 8px 0;
+    font-size: 30px;
+    line-height: 1;
+    font-weight: 800;
+    color: #174A73;
+}
+
+#esp-it-dashboard-container .esp-it-kpi-note {
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+/* KPI STATUS COLORS */
+
+#esp-it-dashboard-container .esp-it-kpi.warning::before {
+    background: #f59e0b;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.warning .esp-it-kpi-value {
+    color: #b45309;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.processing::before {
+    background: #3b82f6;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.processing .esp-it-kpi-value {
+    color: #2563eb;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.submitted::before {
+    background: #a855f7;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.submitted .esp-it-kpi-value {
+    color: #7e22ce;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.success::before {
+    background: #22c55e;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.success .esp-it-kpi-value {
+    color: #15803d;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.danger::before {
+    background: #ef4444;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.danger .esp-it-kpi-value {
+    color: #dc2626;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.today::before {
+    background: #06b6d4;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.booked::before {
+    background: #eab308;
+}
+
+#esp-it-dashboard-container .esp-it-kpi.rooms::before {
+    background: #14b8a6;
+}
+
+/* REPORT FILTERS */
+
+#esp-it-dashboard-container .esp-it-filter-panel {
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-filter-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+#esp-it-dashboard-container .esp-it-filter-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #174A73;
+}
+
+#esp-it-dashboard-container .esp-it-filter-subtitle {
+    margin-top: 4px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+#esp-it-dashboard-container .esp-it-filter-count {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#esp-it-dashboard-container .esp-it-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+#esp-it-dashboard-container .esp-it-filter-field {
+    min-width: 0;
+}
+
+#esp-it-dashboard-container .esp-it-filter-field label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #475569;
+}
+
+#esp-it-dashboard-container .esp-it-filter-field input,
+#esp-it-dashboard-container .esp-it-filter-field select {
+    width: 100%;
+    height: 38px;
+    padding: 0 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #fff;
+    color: #334155;
+    font-size: 12px;
+    outline: none;
+}
+
+#esp-it-dashboard-container .esp-it-filter-field input:focus,
+#esp-it-dashboard-container .esp-it-filter-field select:focus {
+    border-color: #174A73;
+    box-shadow: 0 0 0 3px rgba(23, 74, 115, 0.1);
+}
+
+/* FILTER BUTTONS */
+
+#esp-it-dashboard-container .esp-it-filter-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+}
+
+#esp-it-dashboard-container .esp-it-filter-reset,
+#esp-it-dashboard-container .esp-it-filter-apply,
+#esp-it-dashboard-container .esp-it-export {
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#esp-it-dashboard-container .esp-it-filter-reset {
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+}
+
+#esp-it-dashboard-container .esp-it-filter-apply {
+    background: #174A73;
+    border: 1px solid #174A73;
+    color: #fff;
+}
+
+#esp-it-dashboard-container .esp-it-export {
+    background: #16a34a;
+    border: 1px solid #16a34a;
+    color: #fff;
+}
+
+#esp-it-dashboard-container .esp-it-export:hover {
+    background: #15803d;
+}
+
+/* REQUEST TABLE */
+
+#esp-it-dashboard-container .esp-it-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+}
+
+#esp-it-dashboard-container .esp-it-table th {
+    padding: 13px 15px;
+    text-align: left;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+#esp-it-dashboard-container .esp-it-table td {
+    padding: 13px 15px;
+    border-top: 1px solid #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+}
+
+#esp-it-dashboard-container .esp-it-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+#esp-it-dashboard-container .esp-it-request-link {
+    color: #2563eb;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#esp-it-dashboard-container .esp-it-status {
+    font-weight: 600;
+}
+
+/* VIEW ALL */
+
+#esp-it-dashboard-container .esp-it-view-all {
+    padding: 8px 14px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+    #esp-it-dashboard-container .esp-it-kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    #esp-it-dashboard-container .esp-it-filter-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    #esp-it-dashboard-container .esp-it-kpi-grid,
+    #esp-it-dashboard-container .esp-it-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    #esp-it-dashboard-container .esp-it-launcher {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #esp-it-dashboard-container .esp-it-kpi-grid,
+    #esp-it-dashboard-container .esp-it-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #esp-it-dashboard-container .esp-it-filter-actions {
+        flex-direction: column;
+    }
+
+    #esp-it-dashboard-container .esp-it-filter-actions button {
+        width: 100%;
+    }
+}

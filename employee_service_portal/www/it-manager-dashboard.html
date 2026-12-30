@@ -1,0 +1,1074 @@
+{% extends "templates/web.html" %}
+
+{% block style %}
+<link rel="stylesheet" href="/assets/employee_service_portal/css/it_manager_dashboard.css">
+{% endblock %}
+
+{% block page_content %}
+
+<div class="esp-it-website">
+
+    <header class="esp-it-page-header">
+        <h1>IT Manager Dashboard</h1>
+        <p>
+            Employee Service Portal Operational Overview
+        </p>
+    </header>
+
+    <div class="esp-it-page-content">
+<div id="esp-it-dashboard-container" style="display:none;">
+<div class="esp-it-dashboard">
+
+    <!-- =================================================
+         DASHBOARD LAUNCHER
+         ================================================= -->
+
+    <div class="esp-it-launcher">
+
+        <div class="esp-it-launcher-info">
+
+            <div class="esp-it-launcher-title">
+                IT Manager Dashboard
+            </div>
+
+            <div class="esp-it-launcher-subtitle">
+                View service request overview, reports and exports
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            class="esp-it-dashboard-toggle"
+            aria-expanded="false"
+        >
+            Open Dashboard
+        </button>
+
+    </div>
+
+
+    <!-- =================================================
+         DASHBOARD PANEL
+         Hidden until Open Dashboard is clicked
+         ================================================= -->
+
+    <div
+        class="esp-it-dashboard-panel"
+        style="display:none;"
+    >
+
+
+        <!-- =================================================
+             LOADING
+             ================================================= -->
+
+        <div class="esp-it-loading">
+            Loading IT Manager Dashboard...
+        </div>
+
+
+        <!-- =================================================
+             DASHBOARD CONTENT
+             ================================================= -->
+
+        <div
+            class="esp-it-content"
+            style="display:none;"
+        >
+
+            <!-- =================================================
+                 HEADER
+                 ================================================= -->
+
+            <div class="esp-it-header">
+
+<!-- ESP IT DASHBOARD HOME BUTTON V1 -->
+<a href="/employee-portal"
+   class="esp-it-home-button"
+   aria-label="Return to Employee Service Portal">
+    <svg viewBox="0 0 24 24"
+         width="16"
+         height="16"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+        <path d="m3 10 9-7 9 7"></path>
+        <path d="M5 9v12h14V9"></path>
+        <path d="M9 21v-8h6v8"></path>
+    </svg>
+    <span>HOME</span>
+</a>
+
+
+                <div>
+
+                    <div class="esp-it-title">
+                        IT Manager Dashboard
+                    </div>
+
+                    <div class="esp-it-subtitle">
+                        Employee Service Portal operational overview
+                    </div>
+
+                </div>
+
+
+                <div class="esp-it-generated">
+                    Updated --
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 VPN SECTION
+                 ================================================= -->
+
+            <div class="esp-it-section-header">
+
+                <div>
+
+                    <div class="esp-it-section-title">
+                        VPN Access Requests
+                    </div>
+
+                    <div class="esp-it-section-subtitle">
+                        Current request workload and processing status
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 VPN KPI CARDS
+                 ================================================= -->
+
+            <div class="esp-it-kpi-grid">
+
+
+                <!-- Manager Approved -->
+
+                <div class="esp-it-kpi warning">
+
+                    <div class="esp-it-kpi-label">
+                        Manager Approved
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-vpn-manager-approved
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Waiting for IT
+                    </div>
+
+                </div>
+
+
+                <!-- IT Processing -->
+
+                <div class="esp-it-kpi processing">
+
+                    <div class="esp-it-kpi-label">
+                        IT Processing
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-vpn-processing
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Currently processing
+                    </div>
+
+                </div>
+
+
+                <!-- Manager Pending -->
+
+                <div class="esp-it-kpi submitted">
+
+                    <div class="esp-it-kpi-label">
+                        Manager Pending
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-vpn-submitted
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Awaiting manager
+                    </div>
+
+                </div>
+
+
+                <!-- Completed -->
+
+                <div class="esp-it-kpi success">
+
+                    <div class="esp-it-kpi-label">
+                        Completed
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-vpn-completed
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Successfully completed
+                    </div>
+
+                </div>
+
+
+                <!-- Rejected -->
+
+                <div class="esp-it-kpi danger">
+
+                    <div class="esp-it-kpi-label">
+                        Rejected
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-vpn-rejected
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Rejected requests
+                    </div>
+
+                </div>
+
+
+                <!-- Total -->
+
+                <div class="esp-it-kpi total">
+
+                    <div class="esp-it-kpi-label">
+                        Total Requests
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-vpn-total
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        All VPN requests
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 MEETING ROOM SECTION
+                 ================================================= -->
+
+            <div
+                class="
+                    esp-it-section-header
+                    esp-it-section-space
+                "
+            >
+
+                <div>
+
+                    <div class="esp-it-section-title">
+                        Meeting Room Overview
+                    </div>
+
+                    <div class="esp-it-section-subtitle">
+                        Booking activity and room availability
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 MEETING ROOM KPI CARDS
+                 ================================================= -->
+
+            <div
+                class="
+                    esp-it-kpi-grid
+                    meeting
+                "
+            >
+
+
+                <!-- Today -->
+
+                <div class="esp-it-kpi today">
+
+                    <div class="esp-it-kpi-label">
+                        Today's Bookings
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-room-today
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Active today
+                    </div>
+
+                </div>
+
+
+                <!-- Booked -->
+
+                <div class="esp-it-kpi booked">
+
+                    <div class="esp-it-kpi-label">
+                        Upcoming / Booked
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-room-booked
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Active reservations
+                    </div>
+
+                </div>
+
+
+                <!-- Completed -->
+
+                <div class="esp-it-kpi success">
+
+                    <div class="esp-it-kpi-label">
+                        Completed
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-room-completed
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Completed bookings
+                    </div>
+
+                </div>
+
+
+                <!-- Cancelled -->
+
+                <div class="esp-it-kpi danger">
+
+                    <div class="esp-it-kpi-label">
+                        Cancelled
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-room-cancelled
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Cancelled bookings
+                    </div>
+
+                </div>
+
+
+                <!-- Active Rooms -->
+
+                <div class="esp-it-kpi rooms">
+
+                    <div class="esp-it-kpi-label">
+                        Active Rooms
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-active-rooms
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Available meeting rooms
+                    </div>
+
+                </div>
+
+
+                <!-- Total Bookings -->
+
+                <div class="esp-it-kpi total">
+
+                    <div class="esp-it-kpi-label">
+                        Total Bookings
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-room-total
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        All room bookings
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 SHARED FOLDER SECTION
+                 ================================================= -->
+
+            <div
+                class="
+                    esp-it-section-header
+                    esp-it-section-space
+                "
+            >
+
+                <div>
+
+                    <div class="esp-it-section-title">
+                        Shared Folder Requests
+                    </div>
+
+                    <div class="esp-it-section-subtitle">
+                        Shared folder access request workload and implementation status
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 SHARED FOLDER KPI CARDS
+                 ================================================= -->
+
+            <div
+                class="
+                    esp-it-kpi-grid
+                    shared-folder
+                "
+            >
+
+
+                <!-- Manager Pending -->
+
+                <div class="esp-it-kpi submitted">
+
+                    <div class="esp-it-kpi-label">
+                        Manager Pending
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-folder-submitted
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Awaiting manager
+                    </div>
+
+                </div>
+
+
+                <!-- IT Manager Approved -->
+
+                <div class="esp-it-kpi warning">
+
+                    <div class="esp-it-kpi-label">
+                        IT Manager Approved
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-folder-it-approved
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Approved by IT Manager
+                    </div>
+
+                </div>
+
+
+                <!-- IT Processing -->
+
+                <div class="esp-it-kpi processing">
+
+                    <div class="esp-it-kpi-label">
+                        IT Processing
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-folder-processing
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Currently processing
+                    </div>
+
+                </div>
+
+
+                <!-- Implementer INFRA -->
+
+                <div class="esp-it-kpi booked">
+
+                    <div class="esp-it-kpi-label">
+                        Implementer INFRA
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-folder-infra
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Assigned for implementation
+                    </div>
+
+                </div>
+
+
+                <!-- Completed -->
+
+                <div class="esp-it-kpi success">
+
+                    <div class="esp-it-kpi-label">
+                        Completed
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-folder-completed
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        Successfully completed
+                    </div>
+
+                </div>
+
+
+                <!-- Total -->
+
+                <div class="esp-it-kpi total">
+
+                    <div class="esp-it-kpi-label">
+                        Total Requests
+                    </div>
+
+                    <div
+                        class="esp-it-kpi-value"
+                        data-folder-total
+                    >
+                        0
+                    </div>
+
+                    <div class="esp-it-kpi-note">
+                        All shared folder requests
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 REPORT FILTERS
+                 ================================================= -->
+
+            <div
+                class="
+                    esp-it-filter-panel
+                    esp-it-section-space
+                "
+            >
+
+                <!-- Filter Header -->
+
+                <div class="esp-it-filter-header">
+
+                    <div>
+
+                        <div class="esp-it-filter-title">
+                            Report Filters
+                        </div>
+
+                        <div class="esp-it-filter-subtitle">
+                            Filter Employee Service Portal requests
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="esp-it-filter-count"
+                        data-filter-count
+                    >
+                        0 records
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     FILTER GRID
+                     ================================================= -->
+
+                <div class="esp-it-filter-grid">
+
+
+                    <!-- Request Service -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Request Service
+                        </label>
+
+                        <select data-filter-service>
+
+                            <option value="">
+                                All Services
+                            </option>
+
+                            <option value="VPN ACCESS REQUEST">
+                                VPN Access Request
+                            </option>
+
+                            <option value="MEETING ROOM BOOKING">
+                                Meeting Room Booking
+                            </option>
+
+                            <option value="SHARED FOLDER REQUEST">
+                                Shared Folder Request
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Status -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Status
+                        </label>
+
+                        <select data-filter-status>
+
+                            <option value="">
+                                All Status
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Request ID -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Request ID
+                        </label>
+
+                        <input
+                            type="text"
+                            data-filter-request
+                            placeholder="Request ID"
+                        >
+
+                    </div>
+
+
+                    <!-- Employee -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Employee
+                        </label>
+
+                        <input
+                            type="text"
+                            data-filter-employee
+                            placeholder="Employee name"
+                        >
+
+                    </div>
+
+
+                    <!-- Department -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Department
+                        </label>
+
+                        <select data-filter-department>
+
+                            <option value="">
+                                All Departments
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Date From -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Date From
+                        </label>
+
+                        <input
+                            type="date"
+                            data-filter-date-from
+                        >
+
+                    </div>
+
+
+                    <!-- Date To -->
+
+                    <div class="esp-it-filter-field">
+
+                        <label>
+                            Date To
+                        </label>
+
+                        <input
+                            type="date"
+                            data-filter-date-to
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     FILTER ACTIONS
+                     ================================================= -->
+
+                <div class="esp-it-filter-actions">
+
+                    <button
+                        type="button"
+                        class="esp-it-filter-reset"
+                    >
+                        Reset
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="esp-it-filter-apply"
+                    >
+                        Apply Filters
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="esp-it-export"
+                    >
+                        Export Excel
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 REPORT TABLE
+                 ================================================= -->
+
+            <div
+                class="
+                    esp-it-section-header
+                    esp-it-section-space
+                "
+            >
+
+                <div>
+
+                    <div class="esp-it-section-title">
+                        Service Requests
+                    </div>
+
+                    <div class="esp-it-section-subtitle">
+                        Employee Service Portal request report
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="esp-it-view-all"
+                >
+                    View All
+                </button>
+
+            </div>
+
+
+            <!-- =================================================
+                 TABLE
+                 ================================================= -->
+
+            <div class="esp-it-table-wrap">
+
+                <table class="esp-it-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Request
+                            </th>
+
+                            <th>
+                                Employee
+                            </th>
+
+                            <th>
+                                Department
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <!-- ESP CURRENT ASSIGNEE COLUMN V1 -->
+                            <th>
+                                Current Assignee
+                            </th>
+
+                            <th>
+                                Last Updated
+                            </th>
+
+                        
+                            <th>Action</th>
+                        </tr>
+            
+
+                    </thead>
+
+
+                    <tbody data-it-request-table>
+
+                        <tr>
+
+                            <td colspan="7">
+                                Loading requests...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PERMISSION ERROR
+             ================================================= -->
+
+        <div
+            class="esp-it-denied"
+            style="display:none;"
+        >
+            You do not have permission to access the IT Manager Dashboard.
+        </div>
+
+
+    </div>
+    <!-- END DASHBOARD PANEL -->
+
+
+</div>
+<!-- END IT MANAGER DASHBOARD -->
+</div>
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     ESP CASE REASSIGNMENT MODAL V1
+     ===================================================== -->
+
+<div id="esp-reassign-modal"
+     class="esp-reassign-overlay"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="esp-reassign-title"
+     style="display:none;">
+
+    <div class="esp-reassign-dialog">
+
+        <div class="esp-reassign-header">
+            <div>
+                <h3 id="esp-reassign-title">Reassign Case</h3>
+                <p>Transfer an active request to an authorized user</p>
+            </div>
+
+            <button type="button"
+                    class="esp-reassign-close"
+                    aria-label="Close">
+                &times;
+            </button>
+        </div>
+
+        <div class="esp-reassign-body">
+
+            <div class="esp-reassign-summary">
+                <div>
+                    <span>Request ID</span>
+                    <strong data-reassign-request>-</strong>
+                </div>
+
+                <div>
+                    <span>Service</span>
+                    <strong data-reassign-service>-</strong>
+                </div>
+
+                <div>
+                    <span>Workflow State</span>
+                    <strong data-reassign-state>-</strong>
+                </div>
+
+                <div>
+                    <span>Current Assignee</span>
+                    <strong data-reassign-current>-</strong>
+                </div>
+            </div>
+
+            <div class="esp-reassign-field">
+                <label for="esp-reassign-user">
+                    New Assignee <span>*</span>
+                </label>
+
+                <select id="esp-reassign-user"
+                        data-reassign-user>
+                    <option value="">Select authorized user</option>
+                </select>
+            </div>
+
+            <div class="esp-reassign-field">
+                <label for="esp-reassign-reason">
+                    Reason for Reassignment <span>*</span>
+                </label>
+
+                <textarea id="esp-reassign-reason"
+                          data-reassign-reason
+                          rows="3"
+                          maxlength="1000"
+                          placeholder="Enter a reason for this reassignment"></textarea>
+            </div>
+
+            <div class="esp-reassign-history">
+                <h4>Reassignment History</h4>
+                <div data-reassign-history>
+                    No reassignment history.
+                </div>
+            </div>
+
+        </div>
+
+        <div class="esp-reassign-footer">
+            <button type="button"
+                    class="esp-reassign-cancel">
+                Cancel
+            </button>
+
+            <button type="button"
+                    class="esp-reassign-submit">
+                Confirm Reassignment
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- END ESP CASE REASSIGNMENT MODAL V1 -->
+
+{% endblock %}
+
+{% block script %}
+<script src="/assets/employee_service_portal/js/it_manager_dashboard.js"></script>
+{% endblock %}
